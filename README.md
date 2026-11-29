@@ -31,7 +31,7 @@ I am a **Senior Flutter Developer** with **4+ years of professional engineering 
 - ⚡ **Mobile Performance:** 60/120 FPS frame budgeting, memory leak mitigation, widget rebuild profiling with Flutter DevTools, and 30%+ APK/IPA size reduction via ProGuard/R8 obfuscation.
 - 💳 **Payment Rails:** Secure checkout flows integrating **PhonePe SDK** and **Razorpay Gateway** (UPI intent, webhook listeners, HMAC-SHA256 signature verification).
 - 🤖 **AI-Augmented Developer Velocity:** Pioneers agentic workflows utilizing **Claude Code, OpenAI Codex, and Google Antigravity**, and develops **custom Model Context Protocol (MCP) servers** to automate repetitive tasks like DTO serialization, mock data scaffolding, and test generation.
-- 🚀 **Indie SaaS Founder:** Creator and operator of [BorageTech](https://boragetech.in), shipping live commercial utilities including **BT SplitBill**, **BT QR Studio**, and **BT Energy Calculator**.
+- 🚀 **Indie SaaS Founder:** Creator and operator of [BorageTech](https://boragetech.in), shipping live commercial utilities including **ExamForm Studio**, **BT QR Studio**, and **BT Energy Calculator**.
 
 ---
 
@@ -54,10 +54,10 @@ I am a **Senior Flutter Developer** with **4+ years of professional engineering 
 
 ### 🚀 Featured Production Projects & BorageTech SaaS
 
-#### 💸 **[BT SplitBill — Smart Group Expense Sharing App](https://splitbill.boragetech.in/)**
-- **Live Android App:** [Google Play Store](https://play.google.com/store/apps/details?id=in.boragetech.btsplitbill) | **Web App:** [splitbill.boragetech.in](https://splitbill.boragetech.in/)
-- Production Flutter application combining local **Hive NoSQL** with **Cloud Firestore** for zero-latency offline expense tracking.
-- Features native address book contact picker, automated **WhatsApp settlement reminders**, and graph-based debt minimization algorithm reducing settle transactions by up to 60%.
+#### 🪪 **[ExamForm Studio — Govt Exam Photo & Signature Resizer](https://boragetech.in/examform_studio.html)**
+- **Live Android App:** [Google Play Store](https://play.google.com/store/apps/details?id=in.boragetech.btsplitbill) | **Product Page:** [boragetech.in/examform_studio.html](https://boragetech.in/examform_studio.html)
+- 100% offline Flutter utility for SSC, UPSC, IBPS, RRB, and NEET/JEE aspirants built with **BLoC/Cubit**, **Dart Isolates**, and **Hive NoSQL**.
+- Features official exam presets, binary-search KB compression, interactive aspect-ratio cropping, signature paper whitening, name/date stamping, and certificate PDF compression under 200 KB.
 
 #### 🔲 **[BT QR Studio — Dynamic QR Generator & SaaS](https://qrstudio.boragetech.in/)**
 - **Live Platform:** [qrstudio.boragetech.in](https://qrstudio.boragetech.in/)
