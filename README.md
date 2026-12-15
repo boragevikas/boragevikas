@@ -1,7 +1,7 @@
 <div align="center">
 
   # Hi there, I'm <a href="https://boragevikas.github.io/boragevikas/">Vikas Borage</a> 👋
-  ### Senior Flutter Developer • Cross-Platform Mobile & AI-Augmented Engineer
+  ### Flutter Developer • Cross-Platform Mobile & AI-Augmented Engineer
 
   <p align="center">
     <a href="https://boragevikas.github.io/boragevikas/">🌐 Portfolio Website</a> •
@@ -24,7 +24,7 @@
 
 ### 👨‍💻 Professional Summary
 
-I am a **Senior Flutter Developer** with **4+ years of professional engineering experience** specializing in high-performance, cross-platform mobile applications for **Android & iOS** using **Flutter & Dart**.
+I am a ** Flutter Developer** with **4+ years of professional engineering experience** specializing in high-performance, cross-platform mobile applications for **Android & iOS** using **Flutter & Dart**.
 
 - 🔭 **Current Focus:** Leading cross-platform mobile architecture and release engineering, managing over **350+ production store deployments** across Google Play Store and Apple App Store.
 - 🏗️ **Architecture & State Management:** Clean Architecture, Layered MVVM, and reactive state management utilizing **GetX, BLoC / Cubit, and Provider**.
