@@ -1,7 +1,7 @@
 <div align="center">
 
   # Hi there, I'm <a href="https://portfolio.boragetech.in/">Vikas Borage</a> 👋
-  ### Software Developer 1 • Creator of BT QR Studio (BorageTech)
+  ### Software Developer • Creator of BT QR Studio (BorageTech)
 
   <p align="center">
     <a href="https://portfolio.boragetech.in/">🌐 Portfolio Website</a> •
@@ -12,7 +12,7 @@
   </p>
 
   <p align="center">
-    <img src="https://img.shields.io/badge/Role-Software_Developer_1-10B981?style=for-the-badge&logo=target&logoColor=white" alt="Software Developer 1" />
+    <img src="https://img.shields.io/badge/Role-Software_Developer-10B981?style=for-the-badge&logo=target&logoColor=white" alt="Software Developer" />
     <img src="https://img.shields.io/badge/Automated_Tests-853%2B_Vitest-0284C7?style=for-the-badge&logo=vitest&logoColor=white" alt="853+ Automated Tests" />
     <img src="https://img.shields.io/badge/Production_Releases-350%2B-6366F1?style=for-the-badge&logo=google-play&logoColor=white" alt="350+ Production Releases" />
     <img src="https://img.shields.io/badge/Crash--Free-99.8%25-10B981?style=for-the-badge&logo=firebase&logoColor=white" alt="99.8% Crash-Free" />
@@ -24,7 +24,7 @@
 
 ### 👨‍💻 Professional Summary
 
-I am a **Software Developer 1** with **4+ years** of production mobile and web engineering experience. Outside my core full-time role, I build and maintain privacy-first side products under **[BorageTech](https://boragetech.in)**.
+I am a **Software Developer** with **4+ years** of production mobile and web engineering experience. Outside my core full-time role, I build and maintain privacy-first side products under **[BorageTech](https://boragetech.in)**.
 
 - 🛠️ **Creator & Software Developer (BorageTech, Part-Time):** Built **BT QR Studio** (`btqrstudio.com`), **ExamForm Studio**, **BT Energy Calculator**, and **ManageLinks**.
 - 🌐 **Full-Stack Web Engineering (BT QR Studio):** React 19, Vite 7, TailwindCSS v4, React Router v7, Node.js 22 Firebase Cloud Functions v2, Cloud Firestore Security Rules, Firebase App Check, and Cloudflare Workers + R2 storage.
