@@ -1,7 +1,7 @@
 <div align="center">
 
   # Hi there, I'm <a href="https://portfolio.boragetech.in/">Vikas Borage</a> 👋
-  ### Founder of BorageTech (Est. Dec 2026) • Full-Stack, Mobile & AI-Augmented Engineer
+  ### Software Developer 1 • Creator of BT QR Studio (BorageTech)
 
   <p align="center">
     <a href="https://portfolio.boragetech.in/">🌐 Portfolio Website</a> •
@@ -12,7 +12,7 @@
   </p>
 
   <p align="center">
-    <img src="https://img.shields.io/badge/BorageTech-Founded_Dec_2026-10B981?style=for-the-badge&logo=target&logoColor=white" alt="BorageTech Founded Dec 2026" />
+    <img src="https://img.shields.io/badge/Role-Software_Developer_1-10B981?style=for-the-badge&logo=target&logoColor=white" alt="Software Developer 1" />
     <img src="https://img.shields.io/badge/Automated_Tests-853%2B_Vitest-0284C7?style=for-the-badge&logo=vitest&logoColor=white" alt="853+ Automated Tests" />
     <img src="https://img.shields.io/badge/Production_Releases-350%2B-6366F1?style=for-the-badge&logo=google-play&logoColor=white" alt="350+ Production Releases" />
     <img src="https://img.shields.io/badge/Crash--Free-99.8%25-10B981?style=for-the-badge&logo=firebase&logoColor=white" alt="99.8% Crash-Free" />
@@ -24,9 +24,9 @@
 
 ### 👨‍💻 Professional Summary
 
-I am the **Founder of [BorageTech](https://boragetech.in)** (established **December 2026**) and a **Full-Stack, Mobile & AI-Augmented Engineer** building privacy-first SaaS platforms, cross-platform mobile apps, and automated software pipelines.
+I am a **Software Developer 1** with **4+ years** of production mobile and web engineering experience. Outside my core full-time role, I build and maintain privacy-first side products under **[BorageTech](https://boragetech.in)**.
 
-- 🚀 **Founder & SaaS Architect (BorageTech, Est. Dec 2026):** Creator of **BT QR Studio** (`btqrstudio.com`), **ExamForm Studio**, **BT Energy Calculator**, and **ManageLinks**.
+- 🛠️ **Creator & Software Developer (BorageTech, Part-Time):** Built **BT QR Studio** (`btqrstudio.com`), **ExamForm Studio**, **BT Energy Calculator**, and **ManageLinks**.
 - 🌐 **Full-Stack Web Engineering (BT QR Studio):** React 19, Vite 7, TailwindCSS v4, React Router v7, Node.js 22 Firebase Cloud Functions v2, Cloud Firestore Security Rules, Firebase App Check, and Cloudflare Workers + R2 storage.
 - 🤖 **Agentic Coding & MCP:** Builds with **Google Antigravity, Claude Code, OpenAI Codex, custom MCP servers, Gemini AI extraction, and domain-specific agent skills** (Sentry triage, autonomous SEO optimization, media automation).
 - 🧪 **Automated Testing & Quality:** Enforces TDD with **89 test suites / 853+ automated tests** (`Vitest`, `@testing-library/react`, `happy-dom`, V8 80%+ coverage gates), ESLint 9, Sentry error/replay monitoring, and build-time SSR pre-rendering.
@@ -58,7 +58,7 @@ I am the **Founder of [BorageTech](https://boragetech.in)** (established **Decem
 - **🔗 [ManageLinks — Smart Link & Deal Curation Engine](https://managelinks.boragetech.in/?demo=true)**
   Mobile-first link-in-bio and deal curation platform powered by Firebase Hosting & Firestore.
 - **🌐 [BorageTech Platform Hub](https://boragetech.in)**
-  Central brand portal for BorageTech (founded December 2026), built with HTML5, Tailwind CSS, and Alpine.js.
+  Central portal for my independent BorageTech product suite, built with HTML5, Tailwind CSS, and Alpine.js.
 - **📖 [The Little Dragon Who Lost His Roar — Children's Book](https://mybook.to/TheLittleDragonBook)**
   Published Amazon KDP children's book created with an automated 300 DPI Python & Pillow publishing pipeline.
 
