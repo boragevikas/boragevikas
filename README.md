@@ -1,20 +1,20 @@
 <div align="center">
 
-  # Hi there, I'm <a href="https://boragevikas.github.io/boragevikas/">Vikas Borage</a> 👋
-  ### Flutter Developer • Cross-Platform Mobile & AI-Augmented Engineer
+  # Hi there, I'm <a href="https://portfolio.boragetech.in/">Vikas Borage</a> 👋
+  ### Founder of BorageTech (Est. Dec 2026) • Full-Stack, Mobile & AI-Augmented Engineer
 
   <p align="center">
-    <a href="https://boragevikas.github.io/boragevikas/">🌐 Portfolio Website</a> •
+    <a href="https://portfolio.boragetech.in/">🌐 Portfolio Website</a> •
     <a href="https://boragetech.in">🚀 BorageTech Hub</a> •
+    <a href="https://btqrstudio.com/">🔲 BT QR Studio</a> •
     <a href="https://linkedin.com/in/vikas-borage">💼 LinkedIn</a> •
-    <a href="mailto:boragevikast@gmail.com">✉️ Email Me</a> •
-    <a href="https://boragevikas.github.io/boragevikas/assets/Vikas_Borage_Flutter_Resume.pdf">📥 Download 1-Page ATS Resume</a>
+    <a href="mailto:boragevikast@gmail.com">✉️ Email Me</a>
   </p>
 
   <p align="center">
-    <img src="https://img.shields.io/badge/Status-Open_to_Remote_Opportunities-10B981?style=for-the-badge&logo=target&logoColor=white" alt="Open to Remote Opportunities" />
-    <img src="https://img.shields.io/badge/Production_Releases-350%2B-0284C7?style=for-the-badge&logo=google-play&logoColor=white" alt="350+ Production Releases" />
-    <img src="https://img.shields.io/badge/Experience-4%2B_Years-6366F1?style=for-the-badge&logo=codeforces&logoColor=white" alt="4+ Years Experience" />
+    <img src="https://img.shields.io/badge/BorageTech-Founded_Dec_2026-10B981?style=for-the-badge&logo=target&logoColor=white" alt="BorageTech Founded Dec 2026" />
+    <img src="https://img.shields.io/badge/Automated_Tests-853%2B_Vitest-0284C7?style=for-the-badge&logo=vitest&logoColor=white" alt="853+ Automated Tests" />
+    <img src="https://img.shields.io/badge/Production_Releases-350%2B-6366F1?style=for-the-badge&logo=google-play&logoColor=white" alt="350+ Production Releases" />
     <img src="https://img.shields.io/badge/Crash--Free-99.8%25-10B981?style=for-the-badge&logo=firebase&logoColor=white" alt="99.8% Crash-Free" />
   </p>
 
@@ -24,96 +24,49 @@
 
 ### 👨‍💻 Professional Summary
 
-I am a ** Flutter Developer** with **4+ years of professional engineering experience** specializing in high-performance, cross-platform mobile applications for **Android & iOS** using **Flutter & Dart**.
+I am the **Founder of [BorageTech](https://boragetech.in)** (established **December 2026**) and a **Full-Stack, Mobile & AI-Augmented Engineer** building privacy-first SaaS platforms, cross-platform mobile apps, and automated software pipelines.
 
-- 🔭 **Current Focus:** Leading cross-platform mobile architecture and release engineering, managing over **350+ production store deployments** across Google Play Store and Apple App Store.
-- 🏗️ **Architecture & State Management:** Clean Architecture, Layered MVVM, and reactive state management utilizing **GetX, BLoC / Cubit, and Provider**.
-- ⚡ **Mobile Performance:** 60/120 FPS frame budgeting, memory leak mitigation, widget rebuild profiling with Flutter DevTools, and 30%+ APK/IPA size reduction via ProGuard/R8 obfuscation.
-- 💳 **Payment Rails:** Secure checkout flows integrating **PhonePe SDK** and **Razorpay Gateway** (UPI intent, webhook listeners, HMAC-SHA256 signature verification).
-- 🤖 **AI-Augmented Developer Velocity:** Pioneers agentic workflows utilizing **Claude Code, OpenAI Codex, and Google Antigravity**, and develops **custom Model Context Protocol (MCP) servers** to automate repetitive tasks like DTO serialization, mock data scaffolding, and test generation.
-- 🚀 **Indie SaaS Founder:** Creator and operator of [BorageTech](https://boragetech.in), shipping live commercial utilities including **ExamForm Studio**, **BT QR Studio**, and **BT Energy Calculator**.
+- 🚀 **Founder & SaaS Architect (BorageTech, Est. Dec 2026):** Creator of **BT QR Studio** (`btqrstudio.com`), **ExamForm Studio**, **BT Energy Calculator**, and **ManageLinks**.
+- 🌐 **Full-Stack Web Engineering (BT QR Studio):** React 19, Vite 7, TailwindCSS v4, React Router v7, Node.js 22 Firebase Cloud Functions v2, Cloud Firestore Security Rules, Firebase App Check, and Cloudflare Workers + R2 storage.
+- 🤖 **Agentic Coding & MCP:** Builds with **Google Antigravity, Claude Code, OpenAI Codex, custom MCP servers, Gemini AI extraction, and domain-specific agent skills** (Sentry triage, autonomous SEO optimization, media automation).
+- 🧪 **Automated Testing & Quality:** Enforces TDD with **89 test suites / 853+ automated tests** (`Vitest`, `@testing-library/react`, `happy-dom`, V8 80%+ coverage gates), ESLint 9, Sentry error/replay monitoring, and build-time SSR pre-rendering.
+- 📱 **Cross-Platform Mobile:** **4+ years** of production Flutter & Dart engineering (**350+ Play Store & App Store releases**), GetX / BLoC / Provider architectures, 60/120 FPS DevTools profiling, and PhonePe / Razorpay / PayPal payment rails.
 
 ---
 
 ### 🛠️ Core Technical Skills
 
-<div align="center">
-
 | Domain | Technologies, Frameworks & Tooling |
 | :--- | :--- |
-| **Mobile & Cross-Platform** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white) ![DevTools](https://img.shields.io/badge/Flutter_DevTools-02569B?style=flat-square) ![Adaptive UI](https://img.shields.io/badge/Material_3_%26_Cupertino-475569?style=flat-square) |
-| **Architecture & State** | ![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-Modular-0284C7?style=flat-square) ![GetX](https://img.shields.io/badge/GetX-Reactive_State_%26_Routes-6366F1?style=flat-square) ![Bloc](https://img.shields.io/badge/Bloc_%2F_Cubit-State-4F46E5?style=flat-square) ![Provider](https://img.shields.io/badge/Provider-State-0284C7?style=flat-square) ![MVVM](https://img.shields.io/badge/Layered_MVVM-DI-059669?style=flat-square) |
-| **AI Tooling & MCP** | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97706?style=flat-square) ![Codex](https://img.shields.io/badge/OpenAI_Codex-10A37F?style=flat-square&logo=openai&logoColor=white) ![Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=flat-square&logo=google&logoColor=white) ![MCP Servers](https://img.shields.io/badge/Custom_MCP_Servers-Connectors-7C3AED?style=flat-square) |
-| **Payments & Commerce** | ![PhonePe](https://img.shields.io/badge/PhonePe_SDK-UPI_Intent-5F259F?style=flat-square) ![Razorpay](https://img.shields.io/badge/Razorpay-Live_Gateway-0C2340?style=flat-square&logo=razorpay&logoColor=white) ![Webhooks](https://img.shields.io/badge/Webhooks-HMAC_SHA256-10B981?style=flat-square) ![Invoicing](https://img.shields.io/badge/Statutory_GST-Invoicing-F59E0B?style=flat-square) |
-| **Cloud & Databases** | ![Firestore](https://img.shields.io/badge/Cloud_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Hive](https://img.shields.io/badge/Hive-NoSQL_Storage-F59E0B?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-sqflite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Cloudflare R2](https://img.shields.io/badge/Cloudflare_R2-F38020?style=flat-square&logo=cloudflare&logoColor=white) |
-| **Release & DevOps** | ![Play Store](https://img.shields.io/badge/Google_Play_Console-414141?style=flat-square&logo=google-play&logoColor=white) ![App Store](https://img.shields.io/badge/App_Store_Connect-1D1D1F?style=flat-square&logo=apple&logoColor=white) ![TestFlight](https://img.shields.io/badge/TestFlight-Beta-2563EB?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/CI%2FCD-Pipelines-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
-
-</div>
+| **Languages & Web Frontend** | JavaScript (ES2024+ / ESM), Dart 3+, TypeScript, Python, React 19, Vite 7, TailwindCSS v4, React Router v7, HTML5/CSS3, Alpine.js |
+| **Agentic Coding, AI & MCP** | Google Antigravity & SDK, Claude Code, OpenAI Codex, Custom MCP Servers, Google Gemini API, Custom Agent Skills, AgentShield Protocols |
+| **Automated Testing & QA** | Vitest (853+ tests), React Testing Library, User Event, happy-dom / jsdom, V8 Coverage Gates (80%+ TDD), Cloud Functions Unit Testing, ESLint 9 |
+| **Mobile & State Architecture** | Flutter SDK (Android & iOS), GetX, BLoC / Cubit, Provider, Dart Isolates, Clean Architecture, Flutter DevTools (60/120 FPS), Kotlin & Swift Interop |
+| **Cloud, Storage & Security** | Node.js 22, Firebase Cloud Functions v2, Cloud Firestore & Security Rules, Firebase Hosting/Auth/App Check, Cloudflare Workers & R2, Hive NoSQL, SQLite, MongoDB |
+| **Payments, SEO & DevOps** | Razorpay, PayPal, PhonePe SDK, HMAC-SHA256 Webhooks, Statutory GST PDF Invoicing (jsPDF), XLSX/CSV/ZIP, SVG/EPS Export, Sentry Replay, SSR Pre-rendering & JSON-LD SEO |
 
 ---
 
-### 🚀 Featured Production Projects & BorageTech SaaS
+### 🚀 Featured BorageTech Products & Projects
 
-#### 🪪 **[ExamForm Studio — Govt Exam Photo & Signature Resizer](https://boragetech.in/examform_studio.html)**
-- **Live Android App:** [Google Play Store](https://play.google.com/store/apps/details?id=in.boragetech.btsplitbill) | **Product Page:** [boragetech.in/examform_studio.html](https://boragetech.in/examform_studio.html)
-- 100% offline Flutter utility for SSC, UPSC, IBPS, RRB, and NEET/JEE aspirants built with **BLoC/Cubit**, **Dart Isolates**, and **Hive NoSQL**.
-- Features official exam presets, binary-search KB compression, interactive aspect-ratio cropping, signature paper whitening, name/date stamping, and certificate PDF compression under 200 KB.
-
-#### 🔲 **[BT QR Studio — Dynamic QR Generator & SaaS](https://qrstudio.boragetech.in/)**
-- **Live Platform:** [qrstudio.boragetech.in](https://qrstudio.boragetech.in/)
-- Enterprise QR studio supporting 17 dynamic/static QR types with **Cloudflare R2** cloud asset storage, scan analytics, and live **Razorpay** checkout with automated GST-compliant invoicing.
-
-#### ⚡ **[BT Energy Calculator — Utility Tariff & Solar ROI Estimator](https://energy.boragetech.in/)**
-- **Live Tool:** [energy.boragetech.in](https://energy.boragetech.in/)
-- Interactive utility platform modeling electricity tariffs across Indian DISCOMs, appliance wattage consumption, and solar investment ROI payback.
-
-#### 🔗 **[ManageLinks — Smart Link & Deal Curation Engine](https://managelinks.boragetech.in/?demo=true)**
-- **Live Demo:** [managelinks.boragetech.in](https://managelinks.boragetech.in/?demo=true)
-- Mobile-first link-in-bio and deal curation engine powered by Firebase Hosting & Firestore for real-time tracking and automated click analytics.
-
-#### 🌐 **[BorageTech Platform Hub](https://boragetech.in)**
-- **Official Hub:** [boragetech.in](https://boragetech.in)
-- The central brand portal showcasing privacy-focused software utilities and production tools built with HTML5, Tailwind CSS, and Alpine.js.
-
-#### 📖 **[The Little Dragon Who Lost His Roar — Published Children's Book](https://mybook.to/TheLittleDragonBook)**
-- **Amazon Book:** [mybook.to/TheLittleDragonBook](https://mybook.to/TheLittleDragonBook) | **Author:** Vikas Borage
-- Published children's picture storybook authored by Vikas Borage. Created using an automated high-resolution Python publishing pipeline ensuring strict 300 DPI full-bleed print dimensions, wrap covers, and fixed-layout Kindle EPUB3 formatting.
-
----
-
-### 🎓 Education & Background
-
-- **Bachelor of Engineering (B.E.) in Electronics & Telecommunication Engineering**  
-  *Mumbai University (Smt. Indira Gandhi College of Engineering, Ghansoli)* | 2017 – 2021 | CGPA: 7.63
-- **In-Plant Industrial Trainee:** ITI Limited Bangalore (Telecommunications, CNC & Optical Fiber)
+- **🔲 [BT QR Studio — AI & Dynamic QR SaaS Platform](https://btqrstudio.com/)**
+  Full-stack QR & smart-page SaaS supporting static/dynamic QR codes, Gemini AI menu extraction, Cloudflare R2 storage, Razorpay & PayPal live checkouts with GST invoicing, bulk XLSX/CSV/ZIP & SVG/EPS poster export, Sentry monitoring, SSR SEO pre-rendering, and 853+ automated Vitest tests.
+- **🪪 [ExamForm Studio — Govt Exam Photo & Signature Resizer](https://boragetech.in/examform_studio.html)**
+  100% offline Flutter utility for SSC, UPSC, IBPS, RRB, and NEET/JEE aspirants built with BLoC/Cubit, Dart Isolates, and Hive NoSQL.
+- **⚡ [BT Energy Calculator — Utility Tariff & Solar ROI Estimator](https://energy.boragetech.in/)**
+  Interactive utility platform modeling electricity tariffs across Indian DISCOMs, appliance wattage consumption, and solar ROI payback.
+- **🔗 [ManageLinks — Smart Link & Deal Curation Engine](https://managelinks.boragetech.in/?demo=true)**
+  Mobile-first link-in-bio and deal curation platform powered by Firebase Hosting & Firestore.
+- **🌐 [BorageTech Platform Hub](https://boragetech.in)**
+  Central brand portal for BorageTech (founded December 2026), built with HTML5, Tailwind CSS, and Alpine.js.
+- **📖 [The Little Dragon Who Lost His Roar — Children's Book](https://mybook.to/TheLittleDragonBook)**
+  Published Amazon KDP children's book created with an automated 300 DPI Python & Pillow publishing pipeline.
 
 ---
 
 ### 📬 Get in Touch
 
-<div align="center">
-
-  <a href="mailto:boragevikast@gmail.com">
-    <img src="https://img.shields.io/badge/Email-boragevikast%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Vikas" />
-  </a>
-  &nbsp;
-  <a href="https://linkedin.com/in/vikas-borage">
-    <img src="https://img.shields.io/badge/LinkedIn-vikas--borage-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://boragevikas.github.io/boragevikas/">
-    <img src="https://img.shields.io/badge/Portfolio-boragevikas.github.io-0284C7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-  </a>
-  &nbsp;
-  <a href="https://boragetech.in">
-    <img src="https://img.shields.io/badge/SaaS_Hub-boragetech.in-10B981?style=for-the-badge&logo=globe&logoColor=white" alt="BorageTech Hub" />
-  </a>
-  &nbsp;
-  <a href="tel:+919326125447">
-    <img src="https://img.shields.io/badge/Phone-%2B91_9326125447-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp / Phone" />
-  </a>
-
-  <br/><br/>
-  <sub>© 2026 Vikas Borage • Senior Flutter Developer &amp; BorageTech Creator</sub>
-
-</div>
+- **Portfolio:** [portfolio.boragetech.in](https://portfolio.boragetech.in/)
+- **BorageTech Hub:** [boragetech.in](https://boragetech.in)
+- **LinkedIn:** [linkedin.com/in/vikas-borage](https://linkedin.com/in/vikas-borage)
+- **Email:** [boragevikast@gmail.com](mailto:boragevikast@gmail.com)

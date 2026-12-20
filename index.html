@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vikas Borage | Senior Flutter Developer • Cross-Platform Mobile &amp; AI-Augmented Engineer</title>
-  <meta name="description" content="Portfolio of Vikas Borage - Senior Flutter Developer with 4+ years experience engineering high-performance cross-platform mobile apps (Android &amp; iOS), BorageTech SaaS products, and AI-augmented developer velocity." />
-  <meta name="keywords" content="Vikas Borage, Flutter Developer, Senior Flutter Engineer, Dart, GetX, BLoC, Provider, Mobile App Developer, BorageTech, ExamForm Studio, BT QR Studio, Claude Code, MCP Servers, Remote Flutter Developer" />
+  <title>Vikas Borage | Founder of BorageTech (Est. Dec 2026) • Full-Stack, Mobile &amp; AI-Augmented Engineer</title>
+  <meta name="description" content="Portfolio of Vikas Borage — Founder of BorageTech (Est. Dec 2026), Full-Stack Web SaaS, Cross-Platform Mobile (Flutter &amp; Dart), and AI-Augmented Engineer. Creator of BT QR Studio and ExamForm Studio." />
+  <meta name="keywords" content="Vikas Borage, BorageTech Founder, BT QR Studio, Full-Stack Engineer, React 19, Vite, TailwindCSS, Node.js, Firebase Cloud Functions, Flutter, Dart, Agentic Coding, Claude Code, OpenAI Codex, Google Antigravity, MCP Servers, Vitest, Automated Testing, Cloudflare R2, Razorpay" />
   <meta name="author" content="Vikas Borage" />
+  <link rel="canonical" href="https://portfolio.boragetech.in/" />
 
   <!-- BorageTech Favicon & Touch Icons -->
   <link rel="icon" type="image/png" href="favicon.png" />
@@ -15,10 +16,14 @@
 
 
   <!-- Open Graph / Social Sharing -->
-  <meta property="og:title" content="Vikas Borage | Senior Flutter Developer • Cross-Platform Mobile &amp; AI-Augmented Engineer" />
-  <meta property="og:description" content="Senior Flutter Developer with 4+ years experience, 350+ production store releases, BorageTech SaaS creator, and AI-augmented engineer." />
-  <meta property="og:image" content="images/profile_vikas.png" />
-  <meta property="og:url" content="https://boragevikas.github.io/boragevikas/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Vikas Borage | Founder of BorageTech • Full-Stack, Mobile &amp; AI-Augmented Engineer" />
+  <meta property="og:description" content="Founder of BorageTech (Est. Dec 2026). Architecting full-stack web SaaS (BT QR Studio), cross-platform mobile apps (350+ store releases), 850+ automated Vitest tests, and agentic AI workflows." />
+  <meta property="og:image" content="https://portfolio.boragetech.in/images/profile_vikas.png" />
+  <meta property="og:url" content="https://portfolio.boragetech.in/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Vikas Borage | Founder of BorageTech • Full-Stack, Mobile &amp; AI Engineer" />
+  <meta name="twitter:description" content="Founder of BorageTech (Est. Dec 2026). Full-Stack Web SaaS, Flutter Mobile, Agentic Coding, and Automated TDD Engineering." />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -387,7 +392,7 @@ body::after {
 .profile-card {
   position: relative;
   width: 360px;
-  padding: 24px;
+  padding: 24px 24px 36px;
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
   border-radius: 24px;
@@ -496,8 +501,8 @@ body::after {
 }
 
 .chip-2 {
-  bottom: 25px;
-  right: -30px;
+  bottom: -16px;
+  right: -20px;
   animation-delay: 2s;
 }
 
@@ -1028,9 +1033,92 @@ body::after {
   }
 }
 
+/* Mobile Menu Toggle & Accessibility */
+.nav-toggle {
+  display: none;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-main);
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 70px;
+  left: 16px;
+  right: 16px;
+  background: rgba(15, 23, 42, 0.96);
+  border: 1px solid var(--border-glow);
+  border-radius: 16px;
+  padding: 16px;
+  backdrop-filter: blur(16px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+  z-index: 999;
+}
+
+.mobile-menu.open {
+  display: block;
+}
+
+.mobile-menu ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mobile-menu a {
+  display: block;
+  padding: 10px 14px;
+  color: var(--text-main);
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 8px;
+}
+
+.mobile-menu a:hover {
+  background: rgba(6, 182, 212, 0.12);
+  color: var(--accent-cyan);
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.skip-link:focus {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  width: auto;
+  height: auto;
+  padding: 10px 16px;
+  background: var(--bg-secondary);
+  color: var(--text-main);
+  border: 1px solid var(--accent-cyan);
+  border-radius: 8px;
+  z-index: 2000;
+}
+
 @media (max-width: 768px) {
   .nav-links {
-    display: none; /* Can be toggled with mobile menu */
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
   }
   
   .hero-title {
@@ -1060,85 +1148,103 @@ body::after {
 </head>
 <body>
 
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
   <!-- Sticky Navbar -->
-  <nav class="navbar" id="navbar">
-    <div class="container nav-container">
-      <a href="#" class="logo">
-        <span class="logo-badge">VB</span>
-        <span>Vikas Borage</span>
-      </a>
-      <ul class="nav-links">
+  <header>
+    <nav class="navbar" id="navbar" aria-label="Primary Navigation">
+      <div class="container nav-container">
+        <a href="#home" class="logo">
+          <span class="logo-badge">VB</span>
+          <span>Vikas Borage</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="https://boragetech.in" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan);">BorageTech Hub ↗</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="assets/Vikas_Borage_Flutter_Resume.pdf" class="btn btn-primary btn-sm" download="Vikas_Borage_Flutter_Resume_1Page_ATS.pdf">
+            <i class="fas fa-file-arrow-down" aria-hidden="true"></i>
+            <span>Resume (PDF)</span>
+          </a>
+          <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle navigation menu">
+            <i class="fas fa-bars" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu" aria-label="Mobile Navigation">
+      <ul>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#education">Education</a></li>
-        <li><a href="https://boragetech.in" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan);">BorageTech Hub ↗</a></li>
+        <li><a href="https://boragetech.in" target="_blank" rel="noopener noreferrer">BorageTech Hub ↗</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <div class="nav-actions">
-        <a href="assets/Vikas_Borage_Flutter_Resume.pdf" class="btn btn-primary btn-sm" download="Vikas_Borage_Flutter_Resume_1Page_ATS.pdf">
-          <i class="fas fa-file-arrow-down"></i>
-          <span>Resume (PDF)</span>
-        </a>
-      </div>
     </div>
-  </nav>
+  </header>
 
+  <main id="main-content">
   <!-- Hero Section -->
   <section class="hero" id="home">
     <div class="container hero-grid">
       <!-- Left Column: Content -->
       <div class="hero-content">
         <div class="status-badge">
-          <span class="status-pulse"></span>
-          <span>Open to Full-Time &amp; Remote Flutter Opportunities</span>
+          <span class="status-pulse" aria-hidden="true"></span>
+          <span>Founder of BorageTech (Est. Dec 2026) • Full-Stack, Mobile &amp; AI Engineering</span>
         </div>
         <h1 class="hero-title">
           Hi, I'm <span class="gradient-text">Vikas Borage</span>
         </h1>
         <div class="hero-subtitle">
-          Senior Flutter Developer • Cross-Platform Mobile &amp; AI-Augmented Engineer
+          Founder of BorageTech (Est. Dec 2026) • Full-Stack, Mobile &amp; AI-Augmented Engineer
         </div>
         <p class="hero-desc">
-          Engineering high-performance, responsive, and resilient cross-platform mobile apps for <strong>Android &amp; iOS</strong> using <strong>Flutter &amp; Dart</strong>. 
-          With <strong>4+ years of professional engineering experience</strong> at Recipto and indie SaaS leadership at <a href="https://boragetech.in" target="_blank" style="color: var(--accent-cyan); text-decoration: underline;">BorageTech</a>, 
-          I have orchestrated <strong>350+ production releases</strong> across Google Play Store and Apple App Store. 
-          I specialize in clean architecture, reactive state management (<strong>GetX, BLoC, Provider</strong>), payment gateway integrations (<strong>PhonePe, Razorpay</strong>), and <strong>AI-augmented developer velocity</strong> using Claude Code, Codex, and custom MCP servers.
+          Founder of <a href="https://boragetech.in" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan); text-decoration: underline;">BorageTech</a> (established December 2026) and engineering leader building full-stack web SaaS platforms, cross-platform mobile apps, and AI-augmented software systems.
+          Architect of <a href="https://btqrstudio.com/" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan); text-decoration: underline;">BT QR Studio</a> using <strong>React 19, Vite 7, TailwindCSS v4, Node.js 22, Firebase Cloud Functions, Cloudflare R2, Gemini AI, Razorpay/PayPal, Sentry, and 850+ automated Vitest tests</strong>—backed by <strong>4+ years of production mobile engineering</strong> and <strong>350+ Play Store &amp; App Store releases</strong> in Flutter &amp; Dart.
         </p>
 
         <!-- CTA Buttons -->
         <div class="hero-actions">
           <a href="assets/Vikas_Borage_Flutter_Resume.pdf" class="btn btn-primary" download="Vikas_Borage_Flutter_Resume_1Page_ATS.pdf">
-            <i class="fas fa-download"></i>
+            <i class="fas fa-download" aria-hidden="true"></i>
             <span>Download 1-Page ATS Resume</span>
           </a>
           <a href="assets/Vikas_Borage_Flutter_Resume_Comprehensive.pdf" class="btn btn-secondary" download="Vikas_Borage_Flutter_Resume_2Page_Comprehensive_ATS.pdf">
-            <i class="fas fa-file-lines"></i>
+            <i class="fas fa-file-lines" aria-hidden="true"></i>
             <span>2-Page Technical Resume</span>
           </a>
           <a href="#projects" class="btn btn-secondary">
-            <i class="fas fa-code-branch"></i>
+            <i class="fas fa-code-branch" aria-hidden="true"></i>
             <span>View Projects</span>
           </a>
         </div>
 
         <!-- Social Links -->
         <div class="hero-socials">
-          <a href="https://linkedin.com/in/vikas-borage" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn">
-            <i class="fab fa-linkedin-in"></i>
+          <a href="https://linkedin.com/in/vikas-borage" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn" aria-label="LinkedIn Profile">
+            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
           </a>
-          <a href="https://github.com/boragevikas" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub">
-            <i class="fab fa-github"></i>
+          <a href="https://github.com/boragevikas" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub" aria-label="GitHub Profile">
+            <i class="fab fa-github" aria-hidden="true"></i>
           </a>
-          <a href="https://boragetech.in" target="_blank" rel="noopener noreferrer" class="social-icon" title="BorageTech SaaS Hub">
-            <i class="fas fa-globe"></i>
+          <a href="https://boragetech.in" target="_blank" rel="noopener noreferrer" class="social-icon" title="BorageTech SaaS Hub" aria-label="BorageTech Hub">
+            <i class="fas fa-globe" aria-hidden="true"></i>
           </a>
-          <a href="mailto:boragevikast@gmail.com" class="social-icon" title="Email Vikas">
-            <i class="fas fa-envelope"></i>
+          <a href="mailto:boragevikast@gmail.com" class="social-icon" title="Email Vikas" aria-label="Email Vikas Borage">
+            <i class="fas fa-envelope" aria-hidden="true"></i>
           </a>
-          <a href="tel:+919326125447" class="social-icon" title="Call / WhatsApp">
-            <i class="fas fa-phone"></i>
+          <a href="tel:+919326125447" class="social-icon" title="Call / WhatsApp" aria-label="Call or WhatsApp Vikas Borage">
+            <i class="fas fa-phone" aria-hidden="true"></i>
           </a>
         </div>
       </div>
@@ -1146,28 +1252,28 @@ body::after {
       <!-- Right Column: Visual Portrait -->
       <div class="hero-visual">
         <div class="floating-chip chip-1">
-          <span class="chip-icon">🚀</span>
-          <span>350+ Store Releases</span>
+          <span class="chip-icon" aria-hidden="true">🚀</span>
+          <span>BorageTech • Est. Dec 2026</span>
         </div>
         <div class="floating-chip chip-2">
-          <span class="chip-icon">📱</span>
-          <span>Android &amp; iOS Parity</span>
+          <span class="chip-icon" aria-hidden="true">🧪</span>
+          <span>853+ Tests • 350+ Releases</span>
         </div>
 
         <div class="profile-card">
           <div class="avatar-wrapper">
             <div class="avatar-glow"></div>
-            <img src="images/profile_vikas.png" alt="Vikas Borage - Senior Flutter Developer" class="avatar-img" />
+            <img src="images/profile_vikas.png" alt="Vikas Borage - Founder of BorageTech, Full-Stack, Mobile &amp; AI-Augmented Engineer" class="avatar-img" width="200" height="200" fetchpriority="high" />
           </div>
           <h2 class="profile-card-name">Vikas Borage</h2>
-          <div class="profile-card-role">Senior Flutter Developer</div>
+          <div class="profile-card-role">Founder, BorageTech • Full-Stack &amp; Mobile Engineer</div>
           <div class="profile-card-tags">
+            <span class="tag-pill">BorageTech (Dec 2026)</span>
+            <span class="tag-pill">React 19 &amp; Vite</span>
+            <span class="tag-pill">Node.js &amp; Firebase</span>
             <span class="tag-pill">Flutter &amp; Dart</span>
-            <span class="tag-pill">GetX &amp; BLoC</span>
-            <span class="tag-pill">PhonePe &amp; Razorpay</span>
-            <span class="tag-pill">AI &amp; Custom MCP</span>
-            <span class="tag-pill">60/120 FPS Profiling</span>
-            <span class="tag-pill">BorageTech SaaS</span>
+            <span class="tag-pill">Agentic AI &amp; MCP</span>
+            <span class="tag-pill">Vitest TDD</span>
           </div>
         </div>
       </div>
@@ -1175,24 +1281,24 @@ body::after {
   </section>
 
   <!-- Stats Section -->
-  <section class="stats-section">
+  <section class="stats-section" aria-label="Key Engineering Metrics">
     <div class="container">
       <div class="stats-grid">
         <div class="stat-card">
-          <div class="stat-number gradient-text">4+</div>
-          <div class="stat-label">Years Production Experience</div>
+          <div class="stat-number gradient-text">Dec 2026</div>
+          <div class="stat-label">BorageTech Founded (boragetech.in)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number gradient-text">4+ Yrs</div>
+          <div class="stat-label">Production Mobile &amp; Web Engineering</div>
         </div>
         <div class="stat-card">
           <div class="stat-number gradient-text">350+</div>
           <div class="stat-label">App Store &amp; Play Store Releases</div>
         </div>
         <div class="stat-card">
-          <div class="stat-number gradient-text">99.8%</div>
-          <div class="stat-label">Crash-Free Session Reliability</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-number gradient-text">SaaS Maker</div>
-          <div class="stat-label">BorageTech Production Suite</div>
+          <div class="stat-number gradient-text">853+</div>
+          <div class="stat-label">Automated Vitest &amp; Cloud Tests</div>
         </div>
       </div>
     </div>
@@ -1203,21 +1309,21 @@ body::after {
     <div class="container">
       <div class="section-header">
         <span class="section-tag">About Me</span>
-        <h2 class="section-title">High-Performance Mobile &amp; AI-Augmented Engineering</h2>
+        <h2 class="section-title">Founder, Full-Stack SaaS &amp; AI-Augmented Engineering</h2>
         <p class="section-desc">
-          Building production-grade applications that combine fluid user experiences with dependable, scalable code.
+          Building privacy-first SaaS products, resilient mobile apps, and agentic engineering pipelines from architecture to production.
         </p>
       </div>
 
       <div class="contact-card" style="max-width: 900px; margin: 0 auto; line-height: 1.8;">
         <p style="margin-bottom: 16px; font-size: 15.5px; color: var(--text-main);">
-          I am a <strong>Senior Flutter Developer</strong> with a Bachelor's Degree in Electronics &amp; Telecommunication Engineering from <strong>Mumbai University</strong>. Over the last 4+ years at <strong>Recipto</strong>, I have led end-to-end mobile application architecture and store deployment pipelines, delivering over <strong>350+ production releases</strong> across the Google Play Store and Apple App Store with 99.8% crash-free session stability.
+          I am the <strong>Founder of <a href="https://boragetech.in" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan); font-weight: 600;">BorageTech</a></strong> (established in <strong>December 2026</strong>) and a <strong>Full-Stack, Mobile &amp; AI-Augmented Software Engineer</strong> with a Bachelor's Degree in Electronics &amp; Telecommunication Engineering from <strong>Mumbai University</strong>. Across 4+ years as a Software Engineer - 1 building production mobile apps at <strong>Recipto</strong> and architecting commercial SaaS platforms under BorageTech, I have shipped <strong>350+ production mobile releases</strong> (99.8% crash-free reliability) alongside modern cloud-native web applications.
         </p>
         <p style="margin-bottom: 16px; font-size: 15.5px; color: var(--text-muted);">
-          My core competencies focus on <strong>Flutter &amp; Dart cross-platform mobile engineering</strong>, reactive state management (<strong>GetX, BLoC / Cubit, Provider</strong>), clean architecture, and 60/120 FPS frame profiling via Flutter DevTools. I have deep production experience integrating payment gateways (<strong>PhonePe SDK, Razorpay</strong>), real-time messaging pipelines with <strong>Firebase Cloud Messaging (FCM)</strong>, and local databases (<strong>SQLite, Hive NoSQL, MongoDB</strong>).
+          Through flagship products like <strong>BT QR Studio</strong> (<a href="https://btqrstudio.com/" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan);">btqrstudio.com</a>), <strong>ExamForm Studio</strong>, and <strong>BT Energy Calculator</strong>, I architect end-to-end systems spanning <strong>React 19, Vite 7, TailwindCSS v4, React Router v7</strong>, <strong>Firebase Cloud Functions v2 (Node.js 22)</strong>, <strong>Cloud Firestore Security Rules</strong>, <strong>Cloudflare Workers &amp; R2</strong>, and <strong>Flutter &amp; Dart</strong> (GetX, BLoC/Cubit, Provider).
         </p>
         <p style="font-size: 15.5px; color: var(--text-muted);">
-          As the founder of <a href="https://boragetech.in" target="_blank" style="color: var(--accent-cyan); font-weight: 600;">BorageTech (boragetech.in)</a>, I design and operate commercial live utilities and SaaS platforms including <strong>ExamForm Studio</strong>, <strong>BT QR Studio</strong>, and <strong>BT Energy Calculator</strong>. I pioneer <strong>AI-augmented developer velocity</strong>—building custom <strong>Model Context Protocol (MCP) servers</strong> and leveraging tools like Claude Code, OpenAI Codex, and Google Antigravity to automate boilerplate, DTO models, and testing pipelines.
+          My engineering workflow is powered by <strong>Agentic Coding &amp; Test-Driven Development (TDD)</strong>: combining <strong>Google Antigravity, Claude Code, OpenAI Codex, custom MCP servers, and domain-specific agent skills</strong> (Sentry triage, autonomous SEO optimization, and automated media workflows) with strict security guardrails and <strong>853+ automated Vitest, React Testing Library, and Cloud Function tests</strong> enforced by 80%+ V8 coverage gates.
         </p>
       </div>
     </div>
@@ -1228,106 +1334,106 @@ body::after {
     <div class="container">
       <div class="section-header">
         <span class="section-tag">Technical Competencies</span>
-        <h2 class="section-title">Core Skills &amp; Technologies</h2>
+        <h2 class="section-title">Core Skills, Languages &amp; Tooling</h2>
         <p class="section-desc">
-          Mobile frameworks, state architectures, AI tooling, payment rails, and cloud services I use in production.
+          Production languages, web &amp; mobile frameworks, agentic AI workflows, automated testing suites, and cloud infrastructure powering BorageTech &amp; BT QR Studio.
         </p>
       </div>
 
       <div class="skills-grid">
-        <!-- Card 1: Mobile -->
+        <!-- Card 1: Languages & Frontend Web -->
         <div class="skill-category-card">
           <div class="skill-cat-header">
-            <div class="skill-cat-icon"><i class="fas fa-mobile-screen"></i></div>
-            <h3 class="skill-cat-title">Mobile &amp; Frameworks</h3>
+            <div class="skill-cat-icon"><i class="fas fa-code" aria-hidden="true"></i></div>
+            <h3 class="skill-cat-title">Languages &amp; Web Frontend</h3>
+          </div>
+          <div class="skill-list-items">
+            <span class="skill-badge">JavaScript (ES2024+ / ESM)</span>
+            <span class="skill-badge">Dart 3+ (Streams, Isolates)</span>
+            <span class="skill-badge">TypeScript &amp; Python</span>
+            <span class="skill-badge">React 19 &amp; React Router v7</span>
+            <span class="skill-badge">Vite 7 &amp; TailwindCSS v4</span>
+            <span class="skill-badge">HTML5, CSS3 &amp; Alpine.js</span>
+          </div>
+        </div>
+
+        <!-- Card 2: Agentic Coding, AI & MCP -->
+        <div class="skill-category-card">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-robot" aria-hidden="true"></i></div>
+            <h3 class="skill-cat-title">Agentic Coding, AI &amp; MCP</h3>
+          </div>
+          <div class="skill-list-items">
+            <span class="skill-badge">Google Antigravity &amp; SDK</span>
+            <span class="skill-badge">Claude Code &amp; OpenAI Codex</span>
+            <span class="skill-badge">Custom MCP Servers</span>
+            <span class="skill-badge">Agent Skills (Sentry / SEO / Video)</span>
+            <span class="skill-badge">Google Gemini API (Menu AI)</span>
+            <span class="skill-badge">AgentShield Security Protocols</span>
+          </div>
+        </div>
+
+        <!-- Card 3: Automated Testing & QA -->
+        <div class="skill-category-card">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-vial-circle-check" aria-hidden="true"></i></div>
+            <h3 class="skill-cat-title">Automated Testing &amp; Quality</h3>
+          </div>
+          <div class="skill-list-items">
+            <span class="skill-badge">Vitest (853+ Automated Tests)</span>
+            <span class="skill-badge">React Testing Library &amp; User Event</span>
+            <span class="skill-badge">happy-dom &amp; jsdom</span>
+            <span class="skill-badge">V8 Coverage Gates (80%+ TDD)</span>
+            <span class="skill-badge">Cloud Functions Unit Testing</span>
+            <span class="skill-badge">ESLint 9 &amp; Flutter DevTools</span>
+          </div>
+        </div>
+
+        <!-- Card 4: Mobile & Cross-Platform -->
+        <div class="skill-category-card">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-mobile-screen" aria-hidden="true"></i></div>
+            <h3 class="skill-cat-title">Mobile &amp; State Architecture</h3>
           </div>
           <div class="skill-list-items">
             <span class="skill-badge">Flutter SDK (Android &amp; iOS)</span>
-            <span class="skill-badge">Dart 3+ (Streams, Isolates)</span>
-            <span class="skill-badge">Flutter DevTools</span>
-            <span class="skill-badge">Responsive &amp; Adaptive UI</span>
-            <span class="skill-badge">Material 3 &amp; Cupertino</span>
-            <span class="skill-badge">Kotlin &amp; Swift Interop</span>
-          </div>
-        </div>
-
-        <!-- Card 2: State & Architecture -->
-        <div class="skill-category-card">
-          <div class="skill-cat-header">
-            <div class="skill-cat-icon"><i class="fas fa-sitemap"></i></div>
-            <h3 class="skill-cat-title">Architecture &amp; State</h3>
-          </div>
-          <div class="skill-list-items">
-            <span class="skill-badge">GetX (State, Routes &amp; DI)</span>
-            <span class="skill-badge">BLoC / Cubit Pattern</span>
-            <span class="skill-badge">Provider</span>
-            <span class="skill-badge">Clean Architecture</span>
-            <span class="skill-badge">Layered MVVM</span>
-            <span class="skill-badge">Dependency Injection</span>
-          </div>
-        </div>
-
-        <!-- Card 3: AI & MCP -->
-        <div class="skill-category-card">
-          <div class="skill-cat-header">
-            <div class="skill-cat-icon"><i class="fas fa-robot"></i></div>
-            <h3 class="skill-cat-title">AI Tooling &amp; MCP</h3>
-          </div>
-          <div class="skill-list-items">
-            <span class="skill-badge">Claude Code</span>
-            <span class="skill-badge">OpenAI Codex</span>
-            <span class="skill-badge">Google Antigravity SDK</span>
-            <span class="skill-badge">Custom MCP Servers</span>
-            <span class="skill-badge">Automated DTO &amp; Test Connectors</span>
-            <span class="skill-badge">Agentic Workflows</span>
-          </div>
-        </div>
-
-        <!-- Card 4: Payments -->
-        <div class="skill-category-card">
-          <div class="skill-cat-header">
-            <div class="skill-cat-icon"><i class="fas fa-credit-card"></i></div>
-            <h3 class="skill-cat-title">Payments &amp; Financials</h3>
-          </div>
-          <div class="skill-list-items">
-            <span class="skill-badge">PhonePe Gateway SDK</span>
-            <span class="skill-badge">Razorpay Gateway</span>
-            <span class="skill-badge">UPI Intent Flows</span>
-            <span class="skill-badge">HMAC-SHA256 Signatures</span>
-            <span class="skill-badge">Webhook Reconciliation</span>
-            <span class="skill-badge">GST Statutory Invoicing</span>
-          </div>
-        </div>
-
-        <!-- Card 5: Cloud & Databases -->
-        <div class="skill-category-card">
-          <div class="skill-cat-header">
-            <div class="skill-cat-icon"><i class="fas fa-database"></i></div>
-            <h3 class="skill-cat-title">Databases &amp; Cloud</h3>
-          </div>
-          <div class="skill-list-items">
-            <span class="skill-badge">Cloud Firestore</span>
-            <span class="skill-badge">Hive NoSQL Storage</span>
-            <span class="skill-badge">SQLite (sqflite)</span>
-            <span class="skill-badge">MongoDB</span>
-            <span class="skill-badge">Firebase FCM &amp; Auth</span>
-            <span class="skill-badge">Offline-First Data Sync</span>
-          </div>
-        </div>
-
-        <!-- Card 6: Release & Profiling -->
-        <div class="skill-category-card">
-          <div class="skill-cat-header">
-            <div class="skill-cat-icon"><i class="fas fa-gauge-high"></i></div>
-            <h3 class="skill-cat-title">DevOps &amp; Performance</h3>
-          </div>
-          <div class="skill-list-items">
-            <span class="skill-badge">Google Play Console</span>
-            <span class="skill-badge">Apple App Store Connect</span>
-            <span class="skill-badge">TestFlight</span>
+            <span class="skill-badge">GetX, BLoC / Cubit &amp; Provider</span>
+            <span class="skill-badge">Clean Architecture &amp; MVVM</span>
             <span class="skill-badge">60/120 FPS Frame Profiling</span>
-            <span class="skill-badge">ProGuard / R8 Obfuscation</span>
-            <span class="skill-badge">CI/CD &amp; Git / GitHub</span>
+            <span class="skill-badge">Kotlin &amp; Swift Interop</span>
+            <span class="skill-badge">Play Store &amp; App Store Connect</span>
+          </div>
+        </div>
+
+        <!-- Card 5: Backend, Cloud & Security -->
+        <div class="skill-category-card">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-cloud" aria-hidden="true"></i></div>
+            <h3 class="skill-cat-title">Cloud, Databases &amp; Security</h3>
+          </div>
+          <div class="skill-list-items">
+            <span class="skill-badge">Node.js 22 &amp; Cloud Functions v2</span>
+            <span class="skill-badge">Cloud Firestore &amp; Security Rules</span>
+            <span class="skill-badge">Firebase Hosting, Auth &amp; App Check</span>
+            <span class="skill-badge">Cloudflare Workers &amp; R2 Storage</span>
+            <span class="skill-badge">Hive NoSQL, SQLite &amp; MongoDB</span>
+            <span class="skill-badge">CSP, HSTS &amp; reCAPTCHA Enterprise</span>
+          </div>
+        </div>
+
+        <!-- Card 6: Payments, SEO & Observability -->
+        <div class="skill-category-card">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-gauge-high" aria-hidden="true"></i></div>
+            <h3 class="skill-cat-title">Payments, Engines &amp; DevOps</h3>
+          </div>
+          <div class="skill-list-items">
+            <span class="skill-badge">Razorpay, PayPal &amp; PhonePe SDK</span>
+            <span class="skill-badge">HMAC-SHA256 Webhook Verification</span>
+            <span class="skill-badge">GST PDF Invoicing (jsPDF)</span>
+            <span class="skill-badge">Bulk XLSX/CSV/ZIP &amp; SVG/EPS</span>
+            <span class="skill-badge">Sentry Replay &amp; GA4 Telemetry</span>
+            <span class="skill-badge">SSR Pre-rendering &amp; JSON-LD SEO</span>
           </div>
         </div>
       </div>
@@ -1338,20 +1444,48 @@ body::after {
   <section class="section" id="experience">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">Career History</span>
-        <h2 class="section-title">Professional Experience</h2>
+        <span class="section-tag">Career &amp; Leadership</span>
+        <h2 class="section-title">Professional Experience &amp; Founding Journey</h2>
         <p class="section-desc">
-          Hands-on software development driving stable releases, high frame rates, and user-friendly mobile features.
+          Building commercial SaaS products as Founder of BorageTech alongside years of high-scale production mobile engineering.
         </p>
       </div>
 
       <div class="timeline">
+        <!-- Role 0: Founder at BorageTech -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 class="timeline-role">Founder &amp; Principal Software Engineer</h3>
+              <span class="timeline-date">Dec 2026 – Present</span>
+            </div>
+            <div class="timeline-company">
+              <strong>BorageTech (<a href="https://boragetech.in" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan);">boragetech.in</a>)</strong> — <em>Mumbai, India • Independent Software &amp; SaaS Studio</em>
+            </div>
+            <ul class="timeline-bullets">
+              <li>
+                <strong>Founded BorageTech (December 2026):</strong> Established an independent product engineering studio delivering privacy-first SaaS platforms and mobile utilities across web and Android, including <strong>BT QR Studio</strong>, <strong>ExamForm Studio</strong>, <strong>BT Energy Calculator</strong>, and <strong>ManageLinks</strong>.
+              </li>
+              <li>
+                <strong>Full-Stack SaaS Architecture (BT QR Studio):</strong> Engineered an end-to-end platform using <strong>React 19, Vite 7, TailwindCSS v4, React Router v7, and Node.js 22 Firebase Cloud Functions v2</strong> backed by strict Firestore Security Rules, Firebase App Check, and <strong>Cloudflare Workers + R2</strong> zero-egress storage.
+              </li>
+              <li>
+                <strong>Agentic Coding &amp; Automated TDD Pipeline:</strong> Standardized engineering workflows with <code>CLAUDE.md</code>, custom agent skills (Sentry triage, autonomous SEO optimization, promo video production), and <strong>89 Vitest/Cloud Function test suites (853+ automated tests)</strong> maintaining 80%+ V8 coverage.
+              </li>
+              <li>
+                <strong>AI, Payments &amp; Observability:</strong> Integrated <strong>Google Gemini AI</strong> menu extraction, live <strong>Razorpay &amp; PayPal</strong> checkouts with HMAC-SHA256 webhooks, automated GST PDF invoicing (<strong>jsPDF</strong>), SSR HTML pre-rendering for SEO, and <strong>Sentry</strong> error/replay monitoring.
+              </li>
+            </ul>
+          </div>
+        </div>
+
         <!-- Job 1: Recipto -->
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
             <div class="timeline-header">
-              <h3 class="timeline-role">Senior Flutter Developer</h3>
+              <h3 class="timeline-role">Software Engineer - 1</h3>
               <span class="timeline-date">May 2022 – Present (4+ Years)</span>
             </div>
             <div class="timeline-company">
@@ -1359,7 +1493,7 @@ body::after {
             </div>
             <ul class="timeline-bullets">
               <li>
-                <strong>Cross-Platform Production Delivery:</strong> Led mobile engineering, release management, and store deployment for two flagship Flutter applications (<strong>Customer App</strong> &amp; <strong>Partner/Rider Store App</strong>), orchestrating <strong>350+ production releases</strong> across Google Play Store and Apple App Store with 99.8% crash-free sessions.
+                <strong>Cross-Platform Production Delivery:</strong> Engineered features, release workflows, and store deployments for two flagship Flutter applications (<strong>Customer App</strong> &amp; <strong>Partner/Rider Store App</strong>), shipping <strong>350+ production releases</strong> across Google Play Store and Apple App Store with 99.8% crash-free sessions.
               </li>
               <li>
                 <strong>State Management &amp; Clean Architecture:</strong> Architected modular, scalable Flutter applications using <strong>GetX</strong> and <strong>Provider</strong>, cleanly decoupling UI from business logic with reactive controllers, lightweight dependency injection, and clean navigation routing.
@@ -1412,39 +1546,40 @@ body::after {
         <span class="section-tag">Portfolio &amp; Products</span>
         <h2 class="section-title">Featured Projects &amp; BorageTech Products</h2>
         <p class="section-desc">
-          Live commercial mobile applications, production SaaS platforms, and published works built for scale and real-world utility.
+          Live commercial SaaS platforms, offline mobile utilities, and published works engineered at BorageTech for scale and real-world utility.
         </p>
       </div>
 
       <div class="projects-grid">
-        <!-- Project 1: Recipto Mobile Suite -->
+        <!-- Project 1: BT QR Studio (Flagship BorageTech SaaS) -->
         <div class="project-card">
           <div>
             <div class="project-badge-top">
-              <div class="project-icon-box"><i class="fas fa-receipt"></i></div>
-              <span class="project-status">Production • 350+ Releases</span>
+              <div class="project-icon-box"><i class="fas fa-qrcode" aria-hidden="true"></i></div>
+              <span class="project-status">Flagship SaaS • 853+ Automated Tests</span>
             </div>
-            <h3 class="project-title">Recipto Customer &amp; Rider Mobile Suite</h3>
+            <h3 class="project-title">BT QR Studio — AI &amp; Dynamic QR SaaS Platform</h3>
             <p class="project-desc">
-              Production dual-application ecosystem handling real-time merchant orders, dispatch fulfillment, customer support chat, and digital receipt tracking. Optimized for smooth 60/120 FPS performance on both low-end and flagship devices.
+              Full-stack commercial QR &amp; smart-page platform supporting static/dynamic QR codes (Digital Menus with Gemini AI card extraction, vCard, PDF Brochures, Bulk Excel/CSV/ZIP, Poster Studio in SVG/EPS/PDF, and Google Review rescue). Powered by React 19, Vite 7, TailwindCSS v4, Node.js 22 Cloud Functions, Cloudflare R2, Razorpay/PayPal webhooks, GST invoicing, Sentry, and SSR SEO pre-rendering.
             </p>
             <div class="project-tags">
-              <span class="project-tag">Flutter</span>
-              <span class="project-tag">Dart</span>
-              <span class="project-tag">GetX &amp; Provider</span>
-              <span class="project-tag">PhonePe SDK</span>
-              <span class="project-tag">Firebase FCM</span>
-              <span class="project-tag">Branch.io</span>
+              <span class="project-tag">React 19 &amp; Vite 7</span>
+              <span class="project-tag">Firebase &amp; Node 22</span>
+              <span class="project-tag">Vitest (853+ Tests)</span>
+              <span class="project-tag">Gemini AI &amp; MCP</span>
+              <span class="project-tag">Cloudflare R2</span>
+              <span class="project-tag">Razorpay &amp; PayPal</span>
+              <span class="project-tag">Sentry &amp; SSR SEO</span>
             </div>
           </div>
           <div class="project-links">
-            <a href="https://play.google.com/store/search?q=hey+recipto&amp;c=apps&amp;hl=en_IN" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-              <i class="fab fa-google-play"></i>
-              <span>Play Store</span>
+            <a href="https://btqrstudio.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+              <i class="fas fa-globe" aria-hidden="true"></i>
+              <span>btqrstudio.com</span>
             </a>
-            <a href="https://apple.com/app-store" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-              <i class="fab fa-app-store-ios"></i>
-              <span>App Store</span>
+            <a href="https://btqrstudio.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+              <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              <span>Launch App</span>
             </a>
           </div>
         </div>
@@ -1453,7 +1588,7 @@ body::after {
         <div class="project-card">
           <div>
             <div class="project-badge-top">
-              <div class="project-icon-box"><i class="fas fa-id-card"></i></div>
+              <div class="project-icon-box"><i class="fas fa-id-card" aria-hidden="true"></i></div>
               <span class="project-status">Android App • 100% Offline</span>
             </div>
             <h3 class="project-title">ExamForm Studio — Govt Exam Photo &amp; Signature Resizer</h3>
@@ -1471,48 +1606,21 @@ body::after {
           </div>
           <div class="project-links">
             <a href="https://play.google.com/store/apps/details?id=in.boragetech.btsplitbill" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-              <i class="fab fa-google-play"></i>
+              <i class="fab fa-google-play" aria-hidden="true"></i>
               <span>Google Play</span>
             </a>
             <a href="https://boragetech.in/examform_studio.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-              <i class="fas fa-arrow-up-right-from-square"></i>
+              <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
               <span>Product Page</span>
             </a>
           </div>
         </div>
 
-        <!-- Project 3: BT QR Studio (BorageTech SaaS) -->
+        <!-- Project 3: BT Energy Calculator (BorageTech Utility) -->
         <div class="project-card">
           <div>
             <div class="project-badge-top">
-              <div class="project-icon-box"><i class="fas fa-qrcode"></i></div>
-              <span class="project-status">Live SaaS • Razorpay Integrated</span>
-            </div>
-            <h3 class="project-title">BT QR Studio — Brand QR Code Generator &amp; Platform</h3>
-            <p class="project-desc">
-              Full-featured QR design platform supporting 17 dynamic/static QR types (vCard, WiFi, Menus, PDFs, Crypto) with Cloudflare R2 cloud storage, dynamic redirect analytics, live Razorpay checkout, and automated GST-compliant invoicing.
-            </p>
-            <div class="project-tags">
-              <span class="project-tag">React / Vite</span>
-              <span class="project-tag">Razorpay Live</span>
-              <span class="project-tag">Cloudflare R2</span>
-              <span class="project-tag">Dynamic Redirects</span>
-              <span class="project-tag">GST Invoicing</span>
-            </div>
-          </div>
-          <div class="project-links">
-            <a href="https://qrstudio.boragetech.in/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-              <i class="fas fa-globe"></i>
-              <span>Launch Platform</span>
-            </a>
-          </div>
-        </div>
-
-        <!-- Project 4: BT Energy Calculator (BorageTech Utility) -->
-        <div class="project-card">
-          <div>
-            <div class="project-badge-top">
-              <div class="project-icon-box"><i class="fas fa-bolt"></i></div>
+              <div class="project-icon-box"><i class="fas fa-bolt" aria-hidden="true"></i></div>
               <span class="project-status">Live Web Utility</span>
             </div>
             <h3 class="project-title">BT Energy Calculator — Utility Tariff &amp; ROI Estimator</h3>
@@ -1529,17 +1637,17 @@ body::after {
           </div>
           <div class="project-links">
             <a href="https://energy.boragetech.in/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-              <i class="fas fa-globe"></i>
+              <i class="fas fa-globe" aria-hidden="true"></i>
               <span>Live Calculator</span>
             </a>
           </div>
         </div>
 
-        <!-- Project 5: ManageLinks / Daily Deals -->
+        <!-- Project 4: ManageLinks / Daily Deals -->
         <div class="project-card">
           <div>
             <div class="project-badge-top">
-              <div class="project-icon-box"><i class="fas fa-link"></i></div>
+              <div class="project-icon-box"><i class="fas fa-link" aria-hidden="true"></i></div>
               <span class="project-status">Live Web Platform</span>
             </div>
             <h3 class="project-title">ManageLinks — Smart Link &amp; Deal Curation Engine</h3>
@@ -1556,44 +1664,44 @@ body::after {
           </div>
           <div class="project-links">
             <a href="https://managelinks.boragetech.in/?demo=true" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-              <i class="fas fa-globe"></i>
+              <i class="fas fa-globe" aria-hidden="true"></i>
               <span>Live Demo</span>
             </a>
           </div>
         </div>
 
-        <!-- Project 6: BorageTech Master Portal -->
+        <!-- Project 5: BorageTech Master Portal -->
         <div class="project-card">
           <div>
             <div class="project-badge-top">
-              <div class="project-icon-box"><i class="fas fa-shield-halved"></i></div>
-              <span class="project-status">Official Brand Hub • Live</span>
+              <div class="project-icon-box"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
+              <span class="project-status">Official Brand Hub • Est. Dec 2026</span>
             </div>
             <h3 class="project-title">BorageTech — Privacy-Focused Software Suite</h3>
             <p class="project-desc">
-              The official central portal showcasing the BorageTech tool collection, mission, privacy policies, and release updates. Designed with clean semantic HTML5, Tailwind CSS, and Alpine.js for instantaneous load times.
+              The official central portal for BorageTech (founded December 2026), showcasing the product ecosystem, engineering mission, privacy policies, and technical articles. Designed with semantic HTML5, Tailwind CSS, and Alpine.js for instantaneous load times.
             </p>
             <div class="project-tags">
               <span class="project-tag">HTML5</span>
               <span class="project-tag">Tailwind CSS</span>
               <span class="project-tag">Alpine.js</span>
-              <span class="project-tag">Brand Portal</span>
+              <span class="project-tag">Firebase Hosting</span>
               <span class="project-tag">SEO Optimized</span>
             </div>
           </div>
           <div class="project-links">
             <a href="https://boragetech.in" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-              <i class="fas fa-globe"></i>
+              <i class="fas fa-globe" aria-hidden="true"></i>
               <span>Visit boragetech.in</span>
             </a>
           </div>
         </div>
 
-        <!-- Project 7: Amazon KDP Published Book -->
+        <!-- Project 6: Amazon KDP Published Book -->
         <div class="project-card">
           <div>
             <div class="project-badge-top">
-              <div class="project-icon-box"><i class="fas fa-book-open"></i></div>
+              <div class="project-icon-box"><i class="fas fa-book-open" aria-hidden="true"></i></div>
               <span class="project-status">Published Book • Amazon KDP</span>
             </div>
             <h3 class="project-title">The Little Dragon Who Lost His Roar — Children's Book</h3>
@@ -1610,17 +1718,17 @@ body::after {
           </div>
           <div class="project-links">
             <a href="https://mybook.to/TheLittleDragonBook" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="background: rgba(245, 158, 11, 0.15); color: #f59e0b; border: 1px solid rgba(245, 158, 11, 0.35);">
-              <i class="fab fa-amazon"></i>
+              <i class="fab fa-amazon" aria-hidden="true"></i>
               <span>View on Amazon</span>
             </a>
           </div>
         </div>
 
-        <!-- Project 8: Voice Assistant & AI -->
+        <!-- Project 7: Voice Assistant & AI -->
         <div class="project-card">
           <div>
             <div class="project-badge-top">
-              <div class="project-icon-box"><i class="fas fa-microphone-lines"></i></div>
+              <div class="project-icon-box"><i class="fas fa-microphone-lines" aria-hidden="true"></i></div>
               <span class="project-status">AI &amp; Computer Vision</span>
             </div>
             <h3 class="project-title">Voice-Enabled Accessibility Assistant &amp; Face Recognition</h3>
@@ -1637,7 +1745,7 @@ body::after {
           </div>
           <div class="project-links">
             <span class="project-tag" style="background: rgba(56, 189, 248, 0.12); color: var(--accent-cyan); border: 1px solid rgba(56, 189, 248, 0.25); padding: 7px 12px; border-radius: 6px; font-weight: 600; font-size: 12px; display: inline-flex; align-items: center; gap: 6px;">
-              <i class="fas fa-flask"></i> Applied AI &amp; Research Prototype
+              <i class="fas fa-flask" aria-hidden="true"></i> Applied AI &amp; Research Prototype
             </span>
           </div>
         </div>
@@ -1649,21 +1757,21 @@ body::after {
   <section class="section" style="padding-top: 20px;">
     <div class="container">
       <div class="resume-cta-banner">
-        <h2 class="resume-cta-title">Looking for an Experienced Flutter &amp; Mobile Engineer?</h2>
+        <h2 class="resume-cta-title">Looking for a Full-Stack, Mobile &amp; AI-Augmented Engineer?</h2>
         <p class="resume-cta-desc">
-          Download my updated ATS-friendly resume to review full technical competencies across Flutter, Dart, state management, payment rails, and AI-augmented developer workflows.
+          Explore my ATS-friendly resume or connect with BorageTech to collaborate on scalable React/Firebase SaaS platforms, Flutter mobile apps, automated test suites, and agentic AI workflows.
         </p>
         <div class="resume-buttons-group">
           <a href="assets/Vikas_Borage_Flutter_Resume.pdf" class="btn btn-primary" download="Vikas_Borage_Flutter_Resume_1Page_ATS.pdf">
-            <i class="fas fa-file-pdf"></i>
+            <i class="fas fa-file-pdf" aria-hidden="true"></i>
             <span>Download 1-Page ATS Resume</span>
           </a>
           <a href="assets/Vikas_Borage_Flutter_Resume_Comprehensive.pdf" class="btn btn-secondary" download="Vikas_Borage_Flutter_Resume_2Page_Comprehensive_ATS.pdf">
-            <i class="fas fa-file-lines"></i>
+            <i class="fas fa-file-lines" aria-hidden="true"></i>
             <span>Download 2-Page Technical Resume</span>
           </a>
-          <a href="assets/Vikas_Borage_Flutter_Resume.pdf" target="_blank" class="btn btn-secondary">
-            <i class="fas fa-arrow-up-right-from-square"></i>
+          <a href="assets/Vikas_Borage_Flutter_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
             <span>Preview in Browser</span>
           </a>
         </div>
@@ -1720,7 +1828,7 @@ body::after {
         <span class="section-tag">Let's Connect</span>
         <h2 class="section-title">Get in Touch</h2>
         <p class="section-desc">
-          Interested in discussing a Flutter mobile role or collaborative engineering project? Feel free to reach out.
+          Interested in collaborating on SaaS products at BorageTech, full-stack web or mobile engineering, or AI-augmented workflows? Feel free to reach out.
         </p>
       </div>
 
@@ -1728,7 +1836,7 @@ body::after {
         <div class="contact-grid">
           <div>
             <div class="contact-item">
-              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
               <div>
                 <div class="contact-label">Email Address</div>
                 <a href="mailto:boragevikast@gmail.com" class="contact-value">boragevikast@gmail.com</a>
@@ -1736,7 +1844,7 @@ body::after {
             </div>
 
             <div class="contact-item">
-              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div class="contact-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
               <div>
                 <div class="contact-label">Phone / WhatsApp</div>
                 <a href="tel:+919326125447" class="contact-value">+91 9326125447</a>
@@ -1744,7 +1852,7 @@ body::after {
             </div>
 
             <div class="contact-item">
-              <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+              <div class="contact-icon"><i class="fas fa-location-dot" aria-hidden="true"></i></div>
               <div>
                 <div class="contact-label">Location</div>
                 <span class="contact-value">Mumbai, Maharashtra, India (Open to Remote / Relocation)</span>
@@ -1754,7 +1862,7 @@ body::after {
 
           <div>
             <div class="contact-item">
-              <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div class="contact-icon"><i class="fab fa-linkedin-in" aria-hidden="true"></i></div>
               <div>
                 <div class="contact-label">LinkedIn Profile</div>
                 <a href="https://linkedin.com/in/vikas-borage" target="_blank" rel="noopener noreferrer" class="contact-value">linkedin.com/in/vikas-borage</a>
@@ -1762,7 +1870,7 @@ body::after {
             </div>
 
             <div class="contact-item">
-              <div class="contact-icon"><i class="fab fa-github"></i></div>
+              <div class="contact-icon"><i class="fab fa-github" aria-hidden="true"></i></div>
               <div>
                 <div class="contact-label">GitHub Repository</div>
                 <a href="https://github.com/boragevikas" target="_blank" rel="noopener noreferrer" class="contact-value">github.com/boragevikas</a>
@@ -1770,7 +1878,7 @@ body::after {
             </div>
 
             <div class="contact-item">
-              <div class="contact-icon"><i class="fas fa-globe"></i></div>
+              <div class="contact-icon"><i class="fas fa-globe" aria-hidden="true"></i></div>
               <div>
                 <div class="contact-label">BorageTech Hub</div>
                 <a href="https://boragetech.in" target="_blank" rel="noopener noreferrer" class="contact-value" style="color: var(--accent-cyan);">boragetech.in</a>
@@ -1781,23 +1889,24 @@ body::after {
       </div>
     </div>
   </section>
+  </main>
 
   <!-- Footer -->
   <footer class="footer">
     <div class="container footer-content">
       <div>
-        © 2026 Vikas Borage • Senior Flutter Developer &amp; BorageTech Creator.
+        © 2026 Vikas Borage • Founder of BorageTech (Est. Dec 2026) • Full-Stack, Mobile &amp; AI Engineer.
       </div>
       <div class="hero-socials" style="gap: 8px;">
-        <a href="https://linkedin.com/in/vikas-borage" target="_blank" rel="noopener noreferrer" class="social-icon" style="width: 36px; height: 36px; font-size: 15px;"><i class="fab fa-linkedin-in"></i></a>
-        <a href="https://github.com/boragevikas" target="_blank" rel="noopener noreferrer" class="social-icon" style="width: 36px; height: 36px; font-size: 15px;"><i class="fab fa-github"></i></a>
-        <a href="https://boragetech.in" target="_blank" rel="noopener noreferrer" class="social-icon" style="width: 36px; height: 36px; font-size: 15px;"><i class="fas fa-globe"></i></a>
-        <a href="mailto:boragevikast@gmail.com" class="social-icon" style="width: 36px; height: 36px; font-size: 15px;"><i class="fas fa-envelope"></i></a>
+        <a href="https://linkedin.com/in/vikas-borage" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn" style="width: 36px; height: 36px; font-size: 15px;"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+        <a href="https://github.com/boragevikas" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub" style="width: 36px; height: 36px; font-size: 15px;"><i class="fab fa-github" aria-hidden="true"></i></a>
+        <a href="https://boragetech.in" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="BorageTech Hub" style="width: 36px; height: 36px; font-size: 15px;"><i class="fas fa-globe" aria-hidden="true"></i></a>
+        <a href="mailto:boragevikast@gmail.com" class="social-icon" aria-label="Email Vikas" style="width: 36px; height: 36px; font-size: 15px;"><i class="fas fa-envelope" aria-hidden="true"></i></a>
       </div>
     </div>
   </footer>
 
-  <!-- Interactive JavaScript for Navbar Scroll Effect -->
+  <!-- Interactive JavaScript for Navbar Scroll Effect & Mobile Menu -->
   <script>
     window.addEventListener('scroll', () => {
       const navbar = document.getElementById('navbar');
@@ -1807,6 +1916,21 @@ body::after {
         navbar.classList.remove('scrolled');
       }
     });
+
+    const navToggle = document.getElementById('navToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (navToggle && mobileMenu) {
+      navToggle.addEventListener('click', () => {
+        const isOpen = mobileMenu.classList.toggle('open');
+        navToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+      mobileMenu.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.remove('open');
+          navToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
   </script>
 </body>
 </html>
